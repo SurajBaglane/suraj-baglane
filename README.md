@@ -13,3 +13,16 @@ An Electrical Engineering graduate with  a strong technical foundation in softwa
   * Data Analysis: NumPy, Pandas, Matplotlib, Microsoft Excel
   * Web & APIs: REST APIs, API Integration, JSON Parsing
   * Tools & DevOps: Git, GitHub (Versionn Control)
+
+ ---
+
+ ### 📌 Featured Projects
+
+  * 📈 [Retail Customer Churn Predictor](https://github.com/suraj-baglane/retail-churn-predictor)
+An active machine learning classification pipeline designed to ingest transactional enterprise data, implement feature scaling, and predict whether historical customers will churn using a **Random Forest Classifier**.
+
+ * 🌤️ [Predictive Weather Demand Forecaster](https://github.com/suraj-baglane/weather-demand-forecaster)
+A streaming data pipeline that requests live data matrices from active external REST APIs and runs them through a **Linear Regression** engine to forecast rainfall density metrics.
+
+* 🏫 [AI-Powered Student Risk Classifier](https://github.com/suraj-baglane/student-risk-classifier)
+An object-oriented administrative platform implementing **K-Nearest Neighbors (KNN)** classification clusters to separate student academic performance trajectories based on tracking features.
